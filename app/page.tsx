@@ -63,7 +63,7 @@ export default function Home() {
             <div className="hero-left">
               <div className="identity-badge">
                 <h1 className="identity-name">Nancy Nakyung Kwak</h1>
-                <p className="identity-title">Statistics & Data Science · Applied Research</p>
+                <p className="identity-title">Applied Statistics · Data Science · Research</p>
               </div>
 
               {/* Hero Academic Context */}
@@ -99,17 +99,17 @@ export default function Home() {
               <div className="hero-contact">
                 <span className="hero-section-label">CONTACT</span>
                 <div className="hero-contact-metadata">
-                  <p className="hero-contact-line">Austin, TX</p>
-                  <p className="hero-contact-line">
+                  <span className="hero-contact-item">
                     <a href="mailto:nancy.kwak@utexas.edu" className="hero-contact-email-link">
                       nancy.kwak@utexas.edu
                     </a>
-                  </p>
-                  <p className="hero-contact-line">
+                  </span>
+                  <span className="hero-contact-separator">&middot;</span>
+                  <span className="hero-contact-item">
                     <a href="tel:+15129710929" className="hero-contact-phone-link">
                       +1 (512) 971-0929
                     </a>
-                  </p>
+                  </span>
                 </div>
               </div>
             </div>
@@ -124,6 +124,8 @@ export default function Home() {
                   Before the outcome<br />
                   becomes obvious.
                 </h2>
+
+
 
                 {/* Abstract Early Signals SVG Graphic: Uncertainty -> Pattern -> Direction */}
                 <div className="signal-graphic-container">
@@ -147,55 +149,67 @@ export default function Home() {
                     {/* Left: Scattered data points representing raw uncertainty */}
                     <g className="uncertainty-group">
                       {/* Raw noisy observations on the left with added outliers for an unresolved feel */}
-                      <circle cx="25" cy="50" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="30" cy="35" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="40" cy="75" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="50" cy="88" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="55" cy="35" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="70" cy="85" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="78" cy="22" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="85" cy="45" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="95" cy="94" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="100" cy="70" r="1.5" className="signal-dot-scatter" />
-                      <circle cx="115" cy="30" r="1.5" className="signal-dot-scatter" />
+                      <circle cx="15" cy="35" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="20" cy="75" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="28" cy="20" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="35" cy="95" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="42" cy="50" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="50" cy="15" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="58" cy="85" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="65" cy="40" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="72" cy="105" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="80" cy="25" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="88" cy="75" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="95" cy="45" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="102" cy="95" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="110" cy="30" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="118" cy="80" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="125" cy="55" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="132" cy="18" r="1.25" className="signal-dot-scatter" />
+                      <circle cx="140" cy="90" r="1.25" className="signal-dot-scatter" />
                       
-                      {/* Observations clearly aligning and transitioning into the trend path */}
-                      <circle cx="130" cy="62" r="1.75" className="signal-dot" />
-                      <circle cx="150" cy="48" r="1.75" className="signal-dot" />
-                      <circle cx="170" cy="42" r="1.75" className="signal-dot" />
-                      <circle cx="195" cy="46" r="1.75" className="signal-dot" />
-                      <circle cx="220" cy="65" r="1.75" className="signal-dot" />
-                      <circle cx="245" cy="74" r="1.75" className="signal-dot" />
-                      <circle cx="270" cy="71" r="1.75" className="signal-dot" />
-                      <circle cx="295" cy="61" r="1.75" className="signal-dot" />
+                      {/* Emerging pattern dots transitioning from noise into structure */}
+                      <circle cx="150" cy="32" r="1.75" className="signal-dot" />
+                      <circle cx="175" cy="92" r="1.75" className="signal-dot" />
+                      <circle cx="205" cy="50" r="1.75" className="signal-dot" />
+                      <circle cx="235" cy="32" r="1.75" className="signal-dot" />
+                      <circle cx="265" cy="88" r="1.75" className="signal-dot" />
+                      <circle cx="295" cy="70" r="1.75" className="signal-dot" />
+                      <circle cx="330" cy="55" r="1.75" className="signal-dot" />
+                      <circle cx="360" cy="66" r="1.75" className="signal-dot" />
                     </g>
 
                     {/* Middle: Emerging Trend Pattern (dashed) */}
                     <path
-                      d="M 120 60 C 170 30, 230 90, 310 60"
+                      d="M 120 60 C 145 10, 175 110, 205 50 C 235 5, 265 115, 295 70 C 320 35, 350 85, 380 65"
                       className="signal-line signal-line-dashed"
                     />
 
                     {/* Right: Resolved Trend Direction (solid line - high contrast) */}
                     <path
-                      d="M 310 60 C 350 45, 410 60, 475 60"
+                      d="M 380 65 C 410 45, 440 60, 475 60"
                       className="signal-line signal-line-solid"
                     />
+
+                    {/* Right: Usable Evidence points directly aligning along the solid path */}
+                    <circle cx="400" cy="53" r="2.25" className="signal-dot-evidence" />
+                    <circle cx="425" cy="55" r="2.25" className="signal-dot-evidence" />
+                    <circle cx="450" cy="58" r="2.25" className="signal-dot-evidence" />
 
                     {/* Right: Restrained decision/endpoint marker in rust */}
                     <circle
                       cx="475"
                       cy="60"
-                      r="2.5"
+                      r="4.5"
                       fill="var(--accent-rust)"
                       className="signal-dot-rust-inner"
                     />
                     <circle
                       cx="475"
                       cy="60"
-                      r="6"
+                      r="11"
                       stroke="var(--accent-rust)"
-                      strokeWidth="0.5"
+                      strokeWidth="0.75"
                       className="signal-dot-rust-outer"
                     />
                   </svg>
@@ -208,6 +222,7 @@ export default function Home() {
                 <p className="hero-bio-right">
                   I’m interested in what the data can tell us early, what it cannot, and how we decide what to do next.
                 </p>
+
               </div>
             </div>
           </section>
@@ -215,11 +230,19 @@ export default function Home() {
           {/* Section: How I Think */}
           <section id="about" className="how-i-think-section">
             <div className="think-grid">
-              <div className="think-label">00 / HOW I THINK<span className="section-dot"></span></div>
+              <div className="think-left">
+                <div className="think-label">00 / HOW I THINK<span className="section-dot"></span></div>
+                <div className="think-personal-note">
+                  <div>I want to remain a lifelong student.</div>
+                  <div style={{ marginTop: '0.45rem' }}>
+                    Learning something new is still one of the most satisfying parts of how I work and live.
+                  </div>
+                </div>
+              </div>
               <div className="think-content">
                 <h2 className="think-title">A little more about how I think</h2>
                 <div className="think-body">
-                  <p>
+                  <p className="think-lead">
                     I’m drawn to problems where the outcome is not obvious yet. Across the different domains I’ve explored, I keep coming back to similar questions: what signals matter early, what remains uncertain, and how those signals should influence the decisions that follow.
                   </p>
                   <p>
@@ -229,6 +252,7 @@ export default function Home() {
                     I’m still exploring where I want to go deeper, and I want that direction to emerge from doing the work: reading closely, building carefully, and learning from people who know these problems well.
                   </p>
                 </div>
+
               </div>
             </div>
           </section>
@@ -257,7 +281,7 @@ export default function Home() {
                 <span className="project-framing">Finding useful signals before severe space weather arrives</span>
                 <h3 className="project-title">Geomagnetic Storm Prediction</h3>
                 <div className="project-meta">Space Weather · Rare Event Prediction · AI4ALL Ignite</div>
-                <div className="project-evidence-line">87,649 observations · 58 variables · 1.83% storm prevalence</div>
+                <div className="project-evidence-line"><span className="evidence-highlight">87,649</span> observations &middot; <span className="evidence-highlight">58</span> variables &middot; <span className="evidence-highlight">1.83%</span> storm prevalence</div>
                 
                 <div className="project-body">
                   <p>
@@ -321,7 +345,7 @@ export default function Home() {
                 <span className="project-framing">Predicting equipment failure from noisy operational data</span>
                 <h3 className="project-title">Rod Pump Failure Analysis</h3>
                 <div className="project-meta">ENERGY ANALYTICS · PREDICTIVE MAINTENANCE · CONOCOPHILLIPS</div>
-                <div className="project-evidence-line">2,592 wells · 54 features · 2,381 wells after preprocessing</div>
+                <div className="project-evidence-line"><span className="evidence-highlight">2,592</span> wells &middot; <span className="evidence-highlight">54</span> features &middot; <span className="evidence-highlight">2,381</span> wells after preprocessing</div>
                 
                 <div className="project-body">
                   <p>
@@ -392,7 +416,7 @@ export default function Home() {
                 <span className="project-framing">What changes when a hitter crosses leagues?</span>
                 <h3 className="project-title">NPB/KBO → MLB Hitter Adjustment</h3>
                 <div className="project-meta">SPORTS ANALYTICS · CROSS-LEAGUE COMPARISON · STATISTICAL MODELING</div>
-                <div className="project-evidence-line">5 hitters · 4 transition stages · mean Year 1 wOBA change: −0.085</div>
+                <div className="project-evidence-line"><span className="evidence-highlight">5</span> hitters &middot; <span className="evidence-highlight">4</span> transition stages &middot; mean Year 1 wOBA change: <span className="evidence-highlight">−0.085</span></div>
                 
                 <div className="project-body">
                   <p>
@@ -467,7 +491,7 @@ export default function Home() {
                 <span className="project-framing">What signals separate a viral video from the rest?</span>
                 <h3 className="project-title">YouTube Virality Prediction</h3>
                 <div className="project-meta">PLATFORM ANALYTICS · CLASSIFICATION · GOOGLE CHALLENGE</div>
-                <div className="project-evidence-line">2.9M+ videos · 11 countries · top-10% virality target</div>
+                <div className="project-evidence-line"><span className="evidence-highlight">2.9M+</span> videos &middot; <span className="evidence-highlight">11</span> countries &middot; top-<span className="evidence-highlight">10%</span> virality target</div>
                 
                 <div className="project-body">
                   <p>
@@ -555,65 +579,6 @@ export default function Home() {
                     </div>
                   </div>
 
-                  {/* Entry 03: 2024 KBO Hitter Stats Explorer */}
-                  <div className="more-work-entry">
-                    <span className="entry-num">03</span>
-                    <div className="entry-details">
-                      <h5 className="entry-title">2024 KBO Hitter Stats Explorer</h5>
-                      <p className="entry-desc">
-                        Interactive R/Shiny application for exploring and comparing hitter performance across the 2024 KBO season.
-                      </p>
-                      <span className="entry-metadata">R &middot; Shiny &middot; Data Visualization</span>
-                      <div className="entry-links">
-                        <a href="https://github.com/nancy1404/kbo-baseball-stats-app" target="_blank" rel="noopener noreferrer" className="entry-link-item">
-                          GitHub <span className="arrow">↗</span>
-                        </a>
-                        <a href="https://nancy1404.shinyapps.io/trial3/" target="_blank" rel="noopener noreferrer" className="entry-link-item">
-                          Live App <span className="arrow">↗</span>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Entry 05: School of Computing: Student Pathways */}
-                  <div className="more-work-entry">
-                    <span className="entry-num">05</span>
-                    <div className="entry-details">
-                      <h5 className="entry-title">School of Computing: Student Pathways</h5>
-                      <p className="entry-desc">
-                        Student-facing web experience designed to explain School of Computing pathways, programs, and opportunities through a responsive interactive interface.
-                      </p>
-                      <span className="entry-metadata">HTML &middot; CSS &middot; JavaScript</span>
-                      <div className="entry-links">
-                        <a href="https://github.com/nancy1404/school-of-computing-event-website" target="_blank" rel="noopener noreferrer" className="entry-link-item">
-                          GitHub <span className="arrow">↗</span>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Entry 07: CoffeeKing Yelp */}
-                  <div className="more-work-entry">
-                    <span className="entry-num">07</span>
-                    <div className="entry-details">
-                      <h5 className="entry-title">CoffeeKing Yelp</h5>
-                      <p className="entry-desc">
-                        SQL and ETL analysis of Yelp business and review data for coffee-market exploration and location-focused business insights.
-                      </p>
-                      <span className="entry-metadata">SQL &middot; SQLite &middot; ETL</span>
-                      <div className="entry-links">
-                        <a href="https://github.com/nancy1404/Coffeeking-Yelp" target="_blank" rel="noopener noreferrer" className="entry-link-item">
-                          GitHub <span className="arrow">↗</span>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-
-                </div>
-
-                {/* Right Column */}
-                <div className="more-work-col more-work-right">
-                  
                   {/* Entry 02: Predicting NBA Player Scoring */}
                   <div className="more-work-entry">
                     <span className="entry-num">02</span>
@@ -629,6 +594,26 @@ export default function Home() {
                         </a>
                         <a href="https://drive.google.com/file/d/1Z03414SZ6Ous3FNKlcf1OO-vo9XTrV9l/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="entry-link-item">
                           Code / R Markdown <span className="arrow">↗</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Entry 03: 2024 KBO Hitter Stats Explorer */}
+                  <div className="more-work-entry">
+                    <span className="entry-num">03</span>
+                    <div className="entry-details">
+                      <h5 className="entry-title">2024 KBO Hitter Stats Explorer</h5>
+                      <p className="entry-desc">
+                        Interactive R/Shiny application for exploring and comparing hitter performance across the 2024 KBO season.
+                      </p>
+                      <span className="entry-metadata">R &middot; Shiny &middot; Data Visualization</span>
+                      <div className="entry-links">
+                        <a href="https://github.com/nancy1404/kbo-baseball-stats-app" target="_blank" rel="noopener noreferrer" className="entry-link-item">
+                          GitHub <span className="arrow">↗</span>
+                        </a>
+                        <a href="https://nancy1404.shinyapps.io/trial3/" target="_blank" rel="noopener noreferrer" className="entry-link-item">
+                          Live App <span className="arrow">↗</span>
                         </a>
                       </div>
                     </div>
@@ -651,6 +636,28 @@ export default function Home() {
                     </div>
                   </div>
 
+                </div>
+
+                {/* Right Column */}
+                <div className="more-work-col more-work-right">
+                  
+                  {/* Entry 05: School of Computing: Student Pathways */}
+                  <div className="more-work-entry">
+                    <span className="entry-num">05</span>
+                    <div className="entry-details">
+                      <h5 className="entry-title">School of Computing: Student Pathways</h5>
+                      <p className="entry-desc">
+                        Student-facing web experience designed to explain School of Computing pathways, programs, and opportunities through a responsive interactive interface.
+                      </p>
+                      <span className="entry-metadata">HTML &middot; CSS &middot; JavaScript</span>
+                      <div className="entry-links">
+                        <a href="https://github.com/nancy1404/school-of-computing-event-website" target="_blank" rel="noopener noreferrer" className="entry-link-item">
+                          GitHub <span className="arrow">↗</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
                   {/* Entry 06: Job Application Tracker */}
                   <div className="more-work-entry">
                     <span className="entry-num">06</span>
@@ -666,6 +673,23 @@ export default function Home() {
                         </a>
                         <a href="https://job-application-tracker-1olhamin2-nancy1405.vercel.app/auth/signin" target="_blank" rel="noopener noreferrer" className="entry-link-item">
                           Live Site <span className="arrow">↗</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Entry 07: CoffeeKing Yelp */}
+                  <div className="more-work-entry">
+                    <span className="entry-num">07</span>
+                    <div className="entry-details">
+                      <h5 className="entry-title">CoffeeKing Yelp</h5>
+                      <p className="entry-desc">
+                        SQL and ETL analysis of Yelp business and review data for coffee-market exploration and location-focused business insights.
+                      </p>
+                      <span className="entry-metadata">SQL &middot; SQLite &middot; ETL</span>
+                      <div className="entry-links">
+                        <a href="https://github.com/nancy1404/Coffeeking-Yelp" target="_blank" rel="noopener noreferrer" className="entry-link-item">
+                          GitHub <span className="arrow">↗</span>
                         </a>
                       </div>
                     </div>
@@ -771,7 +795,11 @@ export default function Home() {
               <div className="experience-grid-container">
                 {/* Entry 1: Developing Intelligence Lab */}
                 <div className="experience-entry">
-                  <h3 className="experience-org">Developing Intelligence Lab</h3>
+                  <h3 className="experience-org">
+                    <a href="https://www.la.utexas.edu/users/dil/" target="_blank" rel="noopener noreferrer" className="org-link">
+                      Developing Intelligence Lab <span className="link-arrow">↗</span>
+                    </a>
+                  </h3>
                   <div className="experience-role-row">
                     <span className="experience-role-title">Computational Research Assistant</span>
                     <span className="experience-date">Fall 2026 &ndash; Present</span>
@@ -779,12 +807,15 @@ export default function Home() {
                   <p className="experience-prose">
                     Joining Dr. Chen Yu’s lab to support computational research on infant language and cognitive development. I’m especially interested in learning how developmental data is prepared, analyzed, and interpreted within an active research environment.
                   </p>
-                  {/* TODO: Add Lab Website URL once available */}
                 </div>
 
                 {/* Entry 2: Break Through Tech AI · Cornell Tech */}
                 <div className="experience-entry">
-                  <h3 className="experience-org">Break Through Tech AI &middot; Cornell Tech</h3>
+                  <h3 className="experience-org">
+                    <a href="https://www.breakthroughtech.org/programs/#ai-program" target="_blank" rel="noopener noreferrer" className="org-link">
+                      Break Through Tech AI &middot; Cornell Tech <span className="link-arrow">↗</span>
+                    </a>
+                  </h3>
                   <div className="experience-role-row">
                     <span className="experience-role-title">ML/AI Fellow &middot; Agentic AI Specialization Participant</span>
                     <span className="experience-date">May 2025 &ndash; Apr 2026</span>
@@ -792,12 +823,15 @@ export default function Home() {
                   <p className="experience-prose">
                     Completed a year-long applied ML fellowship spanning machine learning foundations, collaborative industry projects, and responsible AI. Later advanced to the Agentic AI Specialization, where I worked on evaluating and building production-oriented AI agents.
                   </p>
-                  {/* TODO: Add ML Foundations Certificate and Program Certificate URLs once available */}
                 </div>
 
                 {/* Entry 3: AI4ALL Ignite */}
                 <div className="experience-entry">
-                  <h3 className="experience-org">AI4ALL Ignite</h3>
+                  <h3 className="experience-org">
+                    <a href="https://ai-4-all.org/ai4all-ignite/" target="_blank" rel="noopener noreferrer" className="org-link">
+                      AI4ALL Ignite <span className="link-arrow">↗</span>
+                    </a>
+                  </h3>
                   <div className="experience-role-row">
                     <span className="experience-role-title">Technology & Engineering Participant</span>
                     <span className="experience-date">May &ndash; Aug 2026</span>
@@ -809,7 +843,11 @@ export default function Home() {
 
                 {/* Entry 4: UT CNS Inventors Practicum · ConocoPhillips */}
                 <div className="experience-entry">
-                  <h3 className="experience-org">UT CNS Inventors Practicum &middot; ConocoPhillips</h3>
+                  <h3 className="experience-org">
+                    <a href="https://fri.cns.utexas.edu/energy-analytics" target="_blank" rel="noopener noreferrer" className="org-link">
+                      UT CNS Inventors Practicum &middot; ConocoPhillips <span className="link-arrow">↗</span>
+                    </a>
+                  </h3>
                   <div className="experience-role-row">
                     <span className="experience-role-title">Student Researcher</span>
                     <span className="experience-date">Jan &ndash; May 2025</span>
@@ -832,7 +870,11 @@ export default function Home() {
               <div className="experience-grid-container">
                 {/* Entry 5: Natural Sciences Council */}
                 <div className="experience-entry">
-                  <h3 className="experience-org">Natural Sciences Council</h3>
+                  <h3 className="experience-org">
+                    <a href="https://sites.utexas.edu/nsc/" target="_blank" rel="noopener noreferrer" className="org-link">
+                      Natural Sciences Council <span className="link-arrow">↗</span>
+                    </a>
+                  </h3>
                   <div className="experience-role-row">
                     <span className="experience-role-title">School of Computing Rep / Student-Faculty Committee Member</span>
                     <span className="experience-date">Aug 2024 &ndash; Present</span>
@@ -840,54 +882,76 @@ export default function Home() {
                   <p className="experience-prose">
                     Represent the School of Computing student community in conversations around academic resources, curriculum, and student needs. My work has also included supporting technical programming and initiatives that connect students with faculty and academic opportunities.
                   </p>
-                  {/* TODO: Add Council Website URL once available */}
                 </div>
 
                 {/* Entry 6: Undergraduate Korean Association */}
                 <div className="experience-entry">
-                  <h3 className="experience-org">Undergraduate Korean Association</h3>
-                  <div className="experience-role-row">
-                    <span className="experience-role-title">
-                      Administrative Officer &rarr; Professional Events Coordinator &rarr; Professional Department Head
-                    </span>
-                    <span className="experience-date">
-                      Sep 2024 &ndash; May 2025 &middot; Jun 2025 &ndash; Nov 2025 &middot; Dec 2025 &ndash; May 2026
-                    </span>
+                  <h3 className="experience-org">
+                    <a href="https://www.texasuka.org/" target="_blank" rel="noopener noreferrer" className="org-link">
+                      Undergraduate Korean Association <span className="link-arrow">↗</span>
+                    </a>
+                  </h3>
+                  <div className="experience-role-history">
+                    <div className="role-history-item">
+                      <span className="role-history-title">Professional Department Head</span>
+                      <span className="role-history-date">Dec 2025 &ndash; May 2026</span>
+                    </div>
+                    <div className="role-history-item">
+                      <span className="role-history-title">Professional Events Coordinator</span>
+                      <span className="role-history-date">Jun 2025 &ndash; Nov 2025</span>
+                    </div>
+                    <div className="role-history-item">
+                      <span className="role-history-title">Administrative Officer</span>
+                      <span className="role-history-date">Sep 2024 &ndash; May 2025</span>
+                    </div>
                   </div>
                   <p className="experience-prose">
                     Progressed through three roles supporting the organization’s professional programming and operations. As Department Head, I helped lead a five-person team focused on career, mentorship, and professional-development programming for members.
                   </p>
-                  {/* TODO: Add Organization Website URL once available */}
                 </div>
 
                 {/* Entry 7: Student Engineering Educating Kids (SEEK) */}
                 <div className="experience-entry">
-                  <h3 className="experience-org">Student Engineering Educating Kids (SEEK)</h3>
-                  <div className="experience-role-row">
-                    <span className="experience-role-title">Mentor &rarr; Program Officer</span>
-                    <span className="experience-date">
-                      Aug 2024 &ndash; Dec 2024 &middot; Jan 2025 &ndash; May 2026
-                    </span>
+                  <h3 className="experience-org">
+                    <a href="https://utseek.com/" target="_blank" rel="noopener noreferrer" className="org-link">
+                      Student Engineering Educating Kids (SEEK) <span className="link-arrow">↗</span>
+                    </a>
+                  </h3>
+                  <div className="experience-role-history">
+                    <div className="role-history-item">
+                      <span className="role-history-title">Program Officer</span>
+                      <span className="role-history-date">Jan 2025 &ndash; May 2026</span>
+                    </div>
+                    <div className="role-history-item">
+                      <span className="role-history-title">Mentor</span>
+                      <span className="role-history-date">Aug 2024 &ndash; Dec 2024</span>
+                    </div>
                   </div>
                   <p className="experience-prose">
                     Began as a mentor delivering hands-on STEM activities for elementary students, then moved into a program leadership role supporting site coordination and weekly programming. The experience taught me a lot about explaining technical ideas clearly to younger audiences.
                   </p>
-                  {/* TODO: Add Program Website URL once available */}
                 </div>
 
                 {/* Entry 8: Women in STEM (WiSTEM) */}
                 <div className="experience-entry">
-                  <h3 className="experience-org">Women in STEM (WiSTEM)</h3>
-                  <div className="experience-role-row">
-                    <span className="experience-role-title">STEM Outreach Ambassador &middot; STEM Girl Day Coordinator</span>
-                    <span className="experience-date">
-                      Aug 2024 &ndash; Present (Ambassador) &middot; Dec 2024 &ndash; Feb 2025, Dec 2025 &ndash; Feb 2026 (Coordinator)
-                    </span>
+                  <h3 className="experience-org">
+                    <a href="https://womeninstem.utexas.edu/" target="_blank" rel="noopener noreferrer" className="org-link">
+                      Women in STEM (WiSTEM) <span className="link-arrow">↗</span>
+                    </a>
+                  </h3>
+                  <div className="experience-role-history">
+                    <div className="role-history-item">
+                      <span className="role-history-title">STEM Girl Day Coordinator</span>
+                      <span className="role-history-date">Dec 2024 &ndash; Feb 2025, Dec 2025 &ndash; Feb 2026</span>
+                    </div>
+                    <div className="role-history-item">
+                      <span className="role-history-title">STEM Outreach Ambassador</span>
+                      <span className="role-history-date">Aug 2024 &ndash; Present</span>
+                    </div>
                   </div>
                   <p className="experience-prose">
                     Support ongoing STEM outreach through WiSTEM and served in two paid seasonal coordinator terms for STEM Girl Day. My work has involved event preparation, outreach logistics, and helping create accessible STEM experiences for younger students.
                   </p>
-                  {/* TODO: Add WiSTEM Website URL once available */}
                 </div>
               </div>
             </div>
@@ -918,7 +982,11 @@ export default function Home() {
                 <div className="academic-area">
                   <div className="area-header">
                     <div className="area-title-row">
-                      <h3 className="area-title">Statistics &amp; Data Science</h3>
+                      <h3 className="area-title">
+                        <a href="https://stat.utexas.edu/academics/undergraduate-major" target="_blank" rel="noopener noreferrer" className="program-link">
+                          Statistics &amp; Data Science <span className="link-arrow">↗</span>
+                        </a>
+                      </h3>
                       <span className="area-credential">B.S.</span>
                     </div>
                     <p className="area-framing">The quantitative core.</p>
@@ -970,7 +1038,11 @@ export default function Home() {
                 <div className="academic-area">
                   <div className="area-header">
                     <div className="area-title-row">
-                      <h3 className="area-title">Analytics &amp; Business of Sports</h3>
+                      <h3 className="area-title">
+                        <a href="https://www.mccombs.utexas.edu/centers-initiatives/business-of-sports-institute/students/undergraduate/" target="_blank" rel="noopener noreferrer" className="program-link">
+                          Analytics &amp; Business of Sports <span className="link-arrow">↗</span>
+                        </a>
+                      </h3>
                       <span className="area-credential">Minor</span>
                     </div>
                     <p className="area-framing">Where quantitative questions meet one of my favorite application domains.</p>
@@ -1007,7 +1079,11 @@ export default function Home() {
                 <div className="academic-area">
                   <div className="area-header">
                     <div className="area-title-row">
-                      <h3 className="area-title">Economics</h3>
+                      <h3 className="area-title">
+                        <a href="https://liberalarts.utexas.edu/economics/undergraduate-program/degree-requirements/minoring-in-economics.html" target="_blank" rel="noopener noreferrer" className="program-link">
+                          Economics <span className="link-arrow">↗</span>
+                        </a>
+                      </h3>
                       <span className="area-credential">Minor</span>
                     </div>
                     <p className="area-framing">Another lens on incentives, markets, and decisions.</p>
@@ -1039,7 +1115,11 @@ export default function Home() {
                 <div className="academic-area">
                   <div className="area-header">
                     <div className="area-title-row">
-                      <h3 className="area-title">Programming &amp; Computation</h3>
+                      <h3 className="area-title">
+                        <a href="https://www.cs.utexas.edu/undergraduate/programming-and-computation-certificate" target="_blank" rel="noopener noreferrer" className="program-link">
+                          Programming &amp; Computation <span className="link-arrow">↗</span>
+                        </a>
+                      </h3>
                       <span className="area-credential">Certificate</span>
                     </div>
                     <p className="area-framing">The computational tools behind the analysis.</p>
@@ -1168,32 +1248,74 @@ export default function Home() {
             </div>
           </section>
 
-          <div className="section-about-clean">
-            <div className="outside-grid">
-              <div className="outside-label">OUTSIDE THE DATA</div>
-              <div className="outside-content">
-                <ul className="outside-list">
-                  <li>Baseball</li>
-                  <li>LEGO</li>
-                  <li>Drums</li>
-                  <li>Math trivia</li>
-                  <li>Coffee Shops</li>
-                </ul>
+          {/* Section: Outside the Data */}
+          <section className="section-outside-the-data">
+            <div className="outside-grid-layout">
+              
+              <div className="outside-left-block">
+                <span className="outside-label">OUTSIDE THE DATA</span>
               </div>
+
+              <div className="outside-right-block">
+                <p className="outside-intro">
+                  A few things I keep coming back to outside of work:
+                </p>
+                <div className="outside-chips">
+                  <span className="outside-chip">Baseball</span>
+                  <span className="outside-chip">LEGO</span>
+                  <span className="outside-chip">Drums</span>
+                  <span className="outside-chip">Local Coffee Shops</span>
+                  <span className="outside-chip">Spotify</span>
+                  <span className="outside-chip">Web dramas</span>
+                  <span className="outside-chip">STEM outreach</span>
+                </div>
+              </div>
+
             </div>
-          </div>
+          </section>
 
           {/* Section: Notes & Reading */}
           <section id="notes" className="section-notes">
             
             {/* Section Introduction */}
             <div className="notes-intro-grid">
-              <div className="notes-intro-num">05 / NOTES & READING<span className="section-dot"></span></div>
+              <div className="notes-left-block">
+                <div className="notes-intro-num">05 / NOTES & READING<span className="section-dot"></span></div>
+                <div className="notes-learning-note">
+                  “It always seems impossible until it’s done.”
+                  <div className="notes-quote-attribution">
+                    — Nelson Mandela
+                  </div>
+                </div>
+              </div>
               <div className="notes-intro-content">
                 <h2 className="notes-section-title">Things I’m thinking about</h2>
                 <p className="notes-section-desc">
                   A place for papers, questions, and ideas I want to return to.
                 </p>
+                <div className="notes-empty-state">
+                  <span className="empty-state-tag">SHELF INDEX</span>
+                  <div className="empty-shelf-visual">
+                    <div className="shelf-row">
+                      <span className="shelf-label">01 / LOGS</span>
+                      <div className="shelf-dots"></div>
+                      <span className="shelf-status">[ Empty ]</span>
+                    </div>
+                    <div className="shelf-row">
+                      <span className="shelf-label">02 / PAPERS</span>
+                      <div className="shelf-dots"></div>
+                      <span className="shelf-status">[ Empty ]</span>
+                    </div>
+                    <div className="shelf-row">
+                      <span className="shelf-label">03 / IDEAS</span>
+                      <div className="shelf-dots"></div>
+                      <span className="shelf-status">[ Empty ]</span>
+                    </div>
+                  </div>
+                  <p className="empty-shelf-note">
+                    A log of papers, articles, questions, and statistical ideas will be added here over time as I continue my coursework and research.
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -1202,44 +1324,72 @@ export default function Home() {
           {/* Section: Contact */}
           <section id="contact" className="section-contact">
             
-            {/* Section Introduction */}
-            <div className="contact-intro-grid">
-              <div className="contact-intro-num">06 / CONTACT<span className="section-dot"></span></div>
-              <div className="contact-intro-content">
-                <h2 className="contact-section-title">Let’s talk.</h2>
+            <div className="contact-grid-layout">
+              
+              {/* Left Column: Numbered section label (matches page-wide system) */}
+              <div className="contact-left-block">
+                <span className="contact-intro-num">06 / CONTACT<span className="section-dot"></span></span>
               </div>
-            </div>
 
-            {/* Contact Body & Links Grid */}
-            <div className="contact-body-grid">
-              <div className="contact-body-content">
-                <div className="contact-desc-container">
-                  <p className="contact-desc">
-                    I’m always open to conversations around research, data, interesting projects, and collaborative ideas.
-                  </p>
-                  <p className="contact-desc">
-                    If you think we should work on something, or just want to talk about a problem worth exploring, I’d be happy to hear from you.
-                  </p>
-                </div>
+              {/* Right Column: Main Content Area containing the split */}
+              <div className="contact-right-block">
+                <div className="contact-content-split">
+                  
+                  {/* Left Side (65-70%): "Let's talk." heading and descriptions */}
+                  <div className="contact-split-main">
+                    <h2 className="contact-section-title">Let’s talk.</h2>
+                    <div className="contact-desc-container">
+                      <p className="contact-desc">
+                        I’m always open to conversations around research, data, interesting projects, and collaborative ideas.
+                      </p>
+                      <p className="contact-desc">
+                        If you think we should work on something, or just want to talk about a problem worth exploring, I’d be happy to hear from you!
+                      </p>
+                    </div>
+                  </div>
 
-                <div className="contact-primary-email">
-                  <a href="mailto:nancy.kwak@utexas.edu" className="email-link">
-                    nancy.kwak@utexas.edu
-                  </a>
-                </div>
+                  {/* Right Side (30-35%): Compact details & social vertical stack */}
+                  <div className="contact-split-sidebar">
+                    
+                    <div className="contact-sidebar-group">
+                      <span className="sidebar-group-label">EMAIL</span>
+                      <a href="mailto:nancy.kwak@utexas.edu" className="sidebar-group-value email-link-cta">
+                        nancy.kwak@utexas.edu
+                      </a>
+                    </div>
 
-                <div className="contact-links-list">
-                  <a href="https://linkedin.com/in/nakyungnancy" target="_blank" rel="noopener noreferrer" className="contact-social-link">
-                    LinkedIn <span className="arrow">↗</span>
-                  </a>
-                  <a href="https://github.com/nancy1404" target="_blank" rel="noopener noreferrer" className="contact-social-link">
-                    GitHub <span className="arrow">↗</span>
-                  </a>
-                  <a href="https://drive.google.com/file/d/1kA1GfosljcDiUZw-6GILCjSou7zcRMAa/view" target="_blank" rel="noopener noreferrer" className="contact-social-link cv-special">
-                    View CV <span className="arrow">↗</span>
-                  </a>
+                    <div className="contact-sidebar-group">
+                      <span className="sidebar-group-label">LOCATION</span>
+                      <span className="sidebar-group-value">Austin, TX</span>
+                    </div>
+
+                    <div className="contact-sidebar-group">
+                      <span className="sidebar-group-label">PHONE</span>
+                      <a href="tel:+15129710929" className="sidebar-group-value phone-link-cta">
+                        +1 (512) 971-0929
+                      </a>
+                    </div>
+
+                    <div className="contact-sidebar-group">
+                      <span className="sidebar-group-label">PROFILES</span>
+                      <div className="sidebar-social-links">
+                        <a href="https://linkedin.com/in/nakyungnancy" target="_blank" rel="noopener noreferrer" className="contact-social-link">
+                          LinkedIn <span className="arrow">↗</span>
+                        </a>
+                        <a href="https://github.com/nancy1404" target="_blank" rel="noopener noreferrer" className="contact-social-link">
+                          GitHub <span className="arrow">↗</span>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1kA1GfosljcDiUZw-6GILCjSou7zcRMAa/view" target="_blank" rel="noopener noreferrer" className="contact-social-link cv-special">
+                          View CV <span className="arrow">↗</span>
+                        </a>
+                      </div>
+                    </div>
+
+                  </div>
+
                 </div>
               </div>
+
             </div>
 
           </section>

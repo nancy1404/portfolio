@@ -70,7 +70,7 @@ export default function Home() {
               <div className="hero-education">
                 <span className="hero-section-label">EDUCATION</span>
                 <h4 className="hero-edu-school">The University of Texas at Austin</h4>
-                <p className="hero-edu-degree">B.S. Statistics & Data Science · Expected Dec 2027</p>
+                <p className="hero-edu-degree">B.S. Statistics & Data Science · Expected May 2027</p>
                 <p className="hero-edu-details">
                   Economics Minor · Analytics & Business of Sports Minor<br />
                   Programming & Computation Certificate
@@ -1021,15 +1021,23 @@ export default function Home() {
                       <span className="course-name">Sequences, Series &amp; Multivariable Calculus</span>
                       <span className="course-code">M 408D</span>
                     </div>
-
-                    <div className="upcoming-divider-label">THIS FALL</div>
-                    <div className="course-row upcoming-course">
+                    <div className="course-row">
                       <span className="course-name">Practical Machine Learning</span>
                       <span className="course-code">SDS 336</span>
                     </div>
-                    <div className="course-row upcoming-course">
+                    <div className="course-row">
                       <span className="course-name">Advanced Statistical Methods</span>
                       <span className="course-code">SDS 354</span>
+                    </div>
+
+                    <div className="upcoming-divider-label">THIS SPRING</div>
+                    <div className="course-row upcoming-course">
+                      <span className="course-name">Case Studies in Data Science</span>
+                      <span className="course-code">SDS 357</span>
+                    </div>
+                    <div className="course-row upcoming-course">
+                      <span className="course-name">Software for Data Science</span>
+                      <span className="course-code">SDS 365</span>
                     </div>
                   </div>
                 </div>
@@ -1061,11 +1069,15 @@ export default function Home() {
                       <span className="course-name">Managerial Accounting</span>
                       <span className="course-code">ACC 312</span>
                     </div>
-
-                    <div className="upcoming-divider-label">THIS FALL</div>
-                    <div className="course-row upcoming-course">
+                    <div className="course-row">
                       <span className="course-name">Performance / Sports Analytics</span>
-                      <span className="course-code">MAN 372T</span>
+                      <span className="course-code">MAN 372T.6</span>
+                    </div>
+
+                    <div className="upcoming-divider-label">THIS SPRING</div>
+                    <div className="course-row upcoming-course">
+                      <span className="course-name">People Analytics</span>
+                      <span className="course-code">MAN 372T.18</span>
                     </div>
                   </div>
                 </div>
@@ -1102,11 +1114,15 @@ export default function Home() {
                       <span className="course-name">Economic Statistics</span>
                       <span className="course-code">ECO 329</span>
                     </div>
-
-                    <div className="upcoming-divider-label">THIS FALL</div>
-                    <div className="course-row upcoming-course">
+                    <div className="course-row">
                       <span className="course-name">Microeconomic Theory</span>
                       <span className="course-code">ECO 420K</span>
+                    </div>
+
+                    <div className="upcoming-divider-label">THIS SPRING</div>
+                    <div className="course-row upcoming-course">
+                      <span className="course-name">Methods of Environmental Policy Analysis</span>
+                      <span className="course-code">ECO 359N</span>
                     </div>
                   </div>
                 </div>
@@ -1138,9 +1154,7 @@ export default function Home() {
                       <span className="course-name">Elements of Databases</span>
                       <span className="course-code">CS 327E</span>
                     </div>
-
-                    <div className="upcoming-divider-label">THIS FALL</div>
-                    <div className="course-row upcoming-course">
+                    <div className="course-row">
                       <span className="course-name">Elements of Scientific Computing</span>
                       <span className="course-code">CS 323E</span>
                     </div>
@@ -1379,9 +1393,11 @@ export default function Home() {
                         <a href="https://github.com/nancy1404" target="_blank" rel="noopener noreferrer" className="contact-social-link">
                           GitHub <span className="arrow">↗</span>
                         </a>
+                        {/* Temporarily hidden pending updated CV — restore by uncommenting
                         <a href="https://drive.google.com/file/d/1kA1GfosljcDiUZw-6GILCjSou7zcRMAa/view" target="_blank" rel="noopener noreferrer" className="contact-social-link cv-special">
                           View CV <span className="arrow">↗</span>
                         </a>
+                        */}
                       </div>
                     </div>
 
